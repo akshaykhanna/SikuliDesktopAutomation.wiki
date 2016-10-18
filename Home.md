@@ -2,7 +2,7 @@
 
 # Files and there content
 
-**sikuli-java.jar** : Java sikuli library to carry out image based automation. Searches a particular image snippet on whole screen (screenshot of current screen) and performed desired action.
+**sikuli-java.jar** : Java sikuli library to carry out image based automation. Searches a particular image snippet on whole screen (screenshot of current screen) and performed desired keyboard or mouse events.
 
 **execute.bat ** : batch code to compile and run java file on pressing enter
 
